@@ -63,8 +63,8 @@ Snapshots:<br>
 </blockquote><tr /></blockquote>
 
 <table>
+![corner drawing](https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg)
 
-![](https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg)
 
 
 You can help this program to be better with Bitcoin donation: <b>12LMcDouArYz2G7vNQUJVLnuorbHgYqrnu</b>
