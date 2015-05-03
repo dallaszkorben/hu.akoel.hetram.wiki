@@ -48,9 +48,10 @@ To run: **java -jar ./hetram-3.1.1.jar**)
 
 Snapshots:<br>
 <br>
-<table>
+<table border="0">
 <blockquote><tr>
-<blockquote><td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg' width='300'>
+<blockquote><td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg' width='300'>
 <td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_color.jpg' width='300'>
 <td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_heatflux.jpg' width='300'>
 </blockquote><tr /></blockquote>
@@ -63,7 +64,7 @@ Snapshots:<br>
 
 <table>
 
-
+![](https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg)
 
 
 You can help this program to be better with Bitcoin donation: <b>12LMcDouArYz2G7vNQUJVLnuorbHgYqrnu</b>
