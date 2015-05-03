@@ -52,9 +52,11 @@ Snapshots:<br>
 <blockquote><tr>
 <blockquote><td>
 <img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg' width='300'>
-<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_color.jpg' width='300'>
-<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_heatflux.jpg' width='300'>
-</blockquote><tr /></blockquote>
+<td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_color.jpg' width='300'>
+<td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_heatflux.jpg' width='300'>
+</blockquote><tr/></blockquote>
 
 <blockquote><tr>
 <blockquote><td>Drawn structure<br>
