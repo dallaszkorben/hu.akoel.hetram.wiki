@@ -1,3 +1,15 @@
+Snapshots:
+<br>
+<table border="0">
+<blockquote><tr>
+<blockquote><td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg' width='300'>
+<td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_color.jpg' width='300'>
+<td>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_heatflux.jpg' width='300'>
+</blockquote><tr/></blockquote>
+
 This program helps you to model the steady-state **2 dimensional heat conduction** in a 2D structural cross-section.
 
 There are 3 modes in the system:
@@ -44,17 +56,7 @@ To run: **java -jar ./hetram-3.1.1.jar**)
 </blockquote><tr />
 <table /></blockquote>
 
-Snapshots:
-<br>
-<table border="0">
-<blockquote><tr>
-<blockquote><td>
-<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg' width='300'>
-<td>
-<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_color.jpg' width='300'>
-<td>
-<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_heatflux.jpg' width='300'>
-</blockquote><tr/></blockquote>
+
 
 <blockquote><tr>
 <blockquote><td>Drawn structure<br>
