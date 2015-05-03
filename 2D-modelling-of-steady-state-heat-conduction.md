@@ -34,15 +34,15 @@ To run: **java -jar ./hetram-3.1.1.jar**)
 <table>
 <blockquote><tr>
 <blockquote><td> Download xml samples:<br>
-<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/homepage-windows.xml'>Windows</a>
+<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/homepage-windows.xml'>Windows</a>
 </blockquote><tr />
 <tr>
 <blockquote><td>
-<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/homepage-corner.xml'>Corner</a>
+<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/homepage-corner.xml'>Corner</a>
 </blockquote><tr />
 <tr>
 <blockquote><td>
-<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/homepage-wallheating.xml'>Wall heating</a>
+<td><a href='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/homepage-wallheating.xml'>Wall heating</a>
 </blockquote><tr />
 <table /></blockquote>
 
@@ -51,9 +51,9 @@ Snapshots:<br>
 <table border="0">
 <blockquote><tr>
 <blockquote><td>
-<img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg' width='300'>
-<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_color.jpg' width='300'>
-<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_heatflux.jpg' width='300'>
+<img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg' width='300'>
+<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_color.jpg' width='300'>
+<td><img src='https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_heatflux.jpg' width='300'>
 </blockquote><tr /></blockquote>
 
 <blockquote><tr>
@@ -63,7 +63,6 @@ Snapshots:<br>
 </blockquote><tr /></blockquote>
 
 <table>
-![corner drawing](https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg)
 
 
 
