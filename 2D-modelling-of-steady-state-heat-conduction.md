@@ -63,7 +63,7 @@ Snapshots:<br>
 </blockquote><tr /></blockquote>
 
 <table>
-![corner drawing](https://github.com/dallaszkorben/hu.akoel.hetram/tree/master/homepage/corner_drawing.jpg)
+![corner drawing](https://github.com/dallaszkorben/hu.akoel.hetram/blob/master/homepage/corner_drawing.jpg)
 
 
 
