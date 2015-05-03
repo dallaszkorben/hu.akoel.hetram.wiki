@@ -1,5 +1,3 @@
-<font size='5'><b>Two dimensional modelling of Steady state Heat Conduction</b></font>
-
 This program helps you to model the steady-state **2 dimensional heat conduction** in a 2D structural cross-section.
 
 There are 3 modes in the system:
@@ -28,7 +26,7 @@ Advatages:
 
 
 Download the actual version: [3.1.1](https://github.com/dallaszkorben/hu.akoel.hetram/blob/3.1.1/hetram-3.1.1.jar)
-( _java 7.0.51 or newer version should be installed to run._
+( _Java 7.0.51 or newer version should be installed._
 To run: **java -jar ./hetram-3.1.1.jar**)
 
 <table>
@@ -46,7 +44,7 @@ To run: **java -jar ./hetram-3.1.1.jar**)
 </blockquote><tr />
 <table /></blockquote>
 
-Snapshots:<br>
+Snapshots:
 <br>
 <table border="0">
 <blockquote><tr>
